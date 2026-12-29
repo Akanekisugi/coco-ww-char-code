@@ -6,7 +6,7 @@
     "Lucilla",
     "Suisui"
   ],
-  "totalCodes": 6,
+  "totalCodes": 7,
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hiyuki_Lucilla_Suisui.json",
   "codes": [
     {
@@ -262,6 +262,59 @@
       "sizeFormatted": "21.11 KB",
       "timestamp": 1787153724,
       "modifiedAt": "2026-08-19T15:35:24.000Z"
+    },
+    {
+      "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.7.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E6%B5%B7%E5%A2%9F%E4%B8%8A%E5%8D%8A%E8%BD%AE%E5%88%87%E8%BD%B4_%E7%AC%91%E5%98%BBBiss_1.0.7.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E6%B5%B7%E5%A2%9F%E4%B8%8A%E5%8D%8A%E8%BD%AE%E5%88%87%E8%BD%B4_%E7%AC%91%E5%98%BBBiss_1.0.7.zip",
+      "name": "绯洛穗_0链海墟上半轮切轴",
+      "description": "0链绯洛穗海墟上半轮切轴\n场景：海墟\n样本：00穗穗 00洛瑟菈 01绯雪\n位置：1号位穗穗 2号位洛瑟菈 3号位绯雪\n共效：穗穗260 绯雪125\n武器：穗穗 守岸人专武 1精 / 洛瑟菈 常驻 1精",
+      "author": "笑嘻Biss",
+      "version": "1.0.7",
+      "team": "Hiyuki, Lucilla, Suisui",
+      "members": [
+        "Hiyuki",
+        "Lucilla",
+        "Suisui"
+      ],
+      "size": 52587,
+      "sizeFormatted": "51.35 KB",
+      "timestamp": 1798548063,
+      "modifiedAt": "2026-12-29T12:41:03.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "wastes"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Suisui",
+            "chain": 0,
+            "weapon": "other",
+            "weapon_name": "守岸人专武",
+            "refine": 1,
+            "er": 260
+          },
+          {
+            "char": "Lucilla",
+            "chain": 0,
+            "weapon": "other",
+            "weapon_name": "常驻",
+            "refine": 1,
+            "er": null
+          },
+          {
+            "char": "Hiyuki",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          }
+        ],
+        "notes": "0链绯洛穗海墟上半轮切轴"
+      }
     }
   ]
 }

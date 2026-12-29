@@ -3,7 +3,7 @@
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
   "totalTeams": 58,
-  "totalCodes": 82,
+  "totalCodes": 84,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -1197,7 +1197,7 @@
         "Mornye",
         "Phrolova"
       ],
-      "totalCodes": 1,
+      "totalCodes": 2,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Cantarella_Mornye_Phrolova.json",
       "codes": [
         {
@@ -1252,6 +1252,59 @@
               }
             ],
             "notes": "弗坎莫轮椅轴\n实机已跑通 复现难度中 主要问题在于可能打不出最后一个一日谱 只能4谱 对于面对一些粪怪 可以在操控弗洛洛或者坎的时候 手动闪避一下 不影响流程 但是一旦手动闪避接入 一般情况下是打不出5谱的\n注意：由于本次对于弗和坎的强化技能一些图像颜色检测是基于本人环境截图 有可能会在一些人的显示环境里识别不够稳定\nv1.1.1 优化：\n· 弗洛洛攒音符按「4A8赫」重做：第一轮 A3→闪避→强化A→普通E→强化A，之后每轮 A3→闪避→强化A\n· Q 改为强化A 出手后再按，不再吞掉强化A\n· 音符满、鼠标指示一亮立刻重击（强化重击有 25 秒冷却，音符先满时多打一会儿属正常）\n· 循环轴第一轮按音符形状判断 A3 是否打中，不受红色特效干扰\n· 坎特蕾拉强化E 改按环的真实颜色识别，漏按时放 Q 前补按（修复 v1.1.0 强化E 按不出）\n· 开关一次自动战斗即从启动轴重新开始\n· 16:9，2K / 1080p 已验，默认键位\n备注：仅供参考"
+          }
+        },
+        {
+          "filename": "Cantarella_Mornye_Phrolova_笑嘻Biss_1.0.5.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Cantarella_Mornye_Phrolova_%E7%AC%91%E5%98%BBBiss_1.0.5.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Cantarella_Mornye_Phrolova_%E7%AC%91%E5%98%BBBiss_1.0.5.zip",
+          "name": "Cantarella_Mornye_Phrolova",
+          "description": "弗坎莫海墟上半轮切轴\n场景：海墟\n样本：21弗洛洛 00坎特蕾拉 00莫宁\n位置：不限\n共效：坎特蕾拉138 莫宁260\n武器：莫宁 4星协奏武器 5精\n0 链弗洛洛理论上也可用，但暂未测试。",
+          "author": "笑嘻Biss",
+          "version": "1.0.5",
+          "team": "Cantarella, Mornye, Phrolova",
+          "members": [
+            "Cantarella",
+            "Mornye",
+            "Phrolova"
+          ],
+          "size": 101291,
+          "sizeFormatted": "98.92 KB",
+          "timestamp": 1798548058,
+          "modifiedAt": "2026-12-29T12:40:58.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "wastes"
+            ],
+            "any_slot": true,
+            "members": [
+              {
+                "char": "Phrolova",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": null
+              },
+              {
+                "char": "Cantarella",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 138
+              },
+              {
+                "char": "Mornye",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "4星协奏武器",
+                "refine": 5,
+                "er": 260
+              }
+            ],
+            "notes": "弗坎莫海墟上半轮切轴"
           }
         }
       ]
@@ -2330,7 +2383,7 @@
         "Lucilla",
         "Suisui"
       ],
-      "totalCodes": 6,
+      "totalCodes": 7,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hiyuki_Lucilla_Suisui.json",
       "codes": [
         {
@@ -2586,6 +2639,59 @@
           "sizeFormatted": "21.11 KB",
           "timestamp": 1787153724,
           "modifiedAt": "2026-08-19T15:35:24.000Z"
+        },
+        {
+          "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.7.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E6%B5%B7%E5%A2%9F%E4%B8%8A%E5%8D%8A%E8%BD%AE%E5%88%87%E8%BD%B4_%E7%AC%91%E5%98%BBBiss_1.0.7.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E6%B5%B7%E5%A2%9F%E4%B8%8A%E5%8D%8A%E8%BD%AE%E5%88%87%E8%BD%B4_%E7%AC%91%E5%98%BBBiss_1.0.7.zip",
+          "name": "绯洛穗_0链海墟上半轮切轴",
+          "description": "0链绯洛穗海墟上半轮切轴\n场景：海墟\n样本：00穗穗 00洛瑟菈 01绯雪\n位置：1号位穗穗 2号位洛瑟菈 3号位绯雪\n共效：穗穗260 绯雪125\n武器：穗穗 守岸人专武 1精 / 洛瑟菈 常驻 1精",
+          "author": "笑嘻Biss",
+          "version": "1.0.7",
+          "team": "Hiyuki, Lucilla, Suisui",
+          "members": [
+            "Hiyuki",
+            "Lucilla",
+            "Suisui"
+          ],
+          "size": 52587,
+          "sizeFormatted": "51.35 KB",
+          "timestamp": 1798548063,
+          "modifiedAt": "2026-12-29T12:41:03.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "wastes"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "守岸人专武",
+                "refine": 1,
+                "er": 260
+              },
+              {
+                "char": "Lucilla",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "常驻",
+                "refine": 1,
+                "er": null
+              },
+              {
+                "char": "Hiyuki",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "0链绯洛穗海墟上半轮切轴"
+          }
         }
       ]
     },
