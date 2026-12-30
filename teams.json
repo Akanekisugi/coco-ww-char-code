@@ -2,8 +2,8 @@
   "repository": "wk321425/coco-ww-char-code",
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
-  "totalTeams": 58,
-  "totalCodes": 84,
+  "totalTeams": 60,
+  "totalCodes": 86,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -4246,6 +4246,138 @@
           "sizeFormatted": "11.46 KB",
           "timestamp": 1792911093,
           "modifiedAt": "2026-10-25T06:51:33.000Z"
+        }
+      ]
+    },
+    {
+      "team": "Buling, Carlotta, Shorekeeper",
+      "slug": "Buling_Carlotta_Shorekeeper",
+      "members": [
+        "Buling",
+        "Carlotta",
+        "Shorekeeper"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Buling_Carlotta_Shorekeeper.json",
+      "codes": [
+        {
+          "filename": "珂卜守矩阵循环_来生茜_1.0.1.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%8F%82%E5%8D%9C%E5%AE%88%E7%9F%A9%E9%98%B5%E5%BE%AA%E7%8E%AF_%E6%9D%A5%E7%94%9F%E8%8C%9C_1.0.1.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%8F%82%E5%8D%9C%E5%AE%88%E7%9F%A9%E9%98%B5%E5%BE%AA%E7%8E%AF_%E6%9D%A5%E7%94%9F%E8%8C%9C_1.0.1.zip",
+          "name": "珂卜守矩阵循环",
+          "description": "实测同练度稳定1W-1.3W分 boss残血优先尝试普攻、处决收尾，保留大招\n场景：矩阵\n样本：60珂莱塔 60卜灵 10守岸人\n位置：不限\n共效：珂莱塔128 卜灵216 守岸人258",
+          "author": "来生茜",
+          "version": "1.0.1",
+          "team": "Buling, Carlotta, Shorekeeper",
+          "members": [
+            "Buling",
+            "Carlotta",
+            "Shorekeeper"
+          ],
+          "size": 46797,
+          "sizeFormatted": "45.7 KB",
+          "timestamp": 1798657462,
+          "modifiedAt": "2026-12-30T19:04:22.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix"
+            ],
+            "any_slot": true,
+            "members": [
+              {
+                "char": "Carlotta",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 128
+              },
+              {
+                "char": "Douling",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 216
+              },
+              {
+                "char": "ShoreKeeper",
+                "chain": 1,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 258
+              }
+            ],
+            "notes": "实测同练度稳定1W-1.3W分 boss残血优先尝试普攻、处决收尾，保留大招"
+          }
+        }
+      ]
+    },
+    {
+      "team": "Brant, Lupa, Shorekeeper",
+      "slug": "Brant_Lupa_Shorekeeper",
+      "members": [
+        "Brant",
+        "Lupa",
+        "Shorekeeper"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Brant_Lupa_Shorekeeper.json",
+      "codes": [
+        {
+          "filename": "船露守双锚_来生茜_v1.0.2.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E8%88%B9%E9%9C%B2%E5%AE%88%E5%8F%8C%E9%94%9A_%E6%9D%A5%E7%94%9F%E8%8C%9C_v1.0.2.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E8%88%B9%E9%9C%B2%E5%AE%88%E5%8F%8C%E9%94%9A_%E6%9D%A5%E7%94%9F%E8%8C%9C_v1.0.2.zip",
+          "name": "船露守双锚",
+          "description": "矩阵实机已测，1.3W分\n场景：矩阵\n样本：30露帕 30布兰特 10守岸人\n位置：1号位露帕 2号位布兰特 3号位守岸人\n共效：露帕138 布兰特280 守岸人251\n武器要求：不限",
+          "author": "来生茜",
+          "version": "1.0.2",
+          "team": "Brant, Lupa, Shorekeeper",
+          "members": [
+            "Brant",
+            "Lupa",
+            "Shorekeeper"
+          ],
+          "size": 37945,
+          "sizeFormatted": "37.06 KB",
+          "timestamp": 1798657458,
+          "modifiedAt": "2026-12-30T19:04:18.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Lupa",
+                "chain": 3,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 138
+              },
+              {
+                "char": "Brant",
+                "chain": 3,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 280
+              },
+              {
+                "char": "ShoreKeeper",
+                "chain": 1,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 251
+              }
+            ],
+            "notes": "矩阵实机已测，1.3W分"
+          }
         }
       ]
     }
